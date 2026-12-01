@@ -658,5 +658,67 @@ Außerdem $e\geq \lim\limits_{n\to\infty} \sum\limits_{k=0}^n \frac{1}{k!}$ (im 
 \end{theorem}
 
 
+\subsection{Polynome}
+\begin{definition}
+	Eine Funktion $p: \C \to \C$ der Form \begin{align*}
+		p(z)=c_0 + c_1z+c_2z^2+\dots+c_nz^n
+	\end{align*} mit $c_n\neq 0$ heißt Polynom vom Grad $\deg(p)=n$ mit Koeffizienten $c_0, \dots, c_n$. Zwei Polynome heißen gleich, falls ihre Koeffizienten übereinstimmen. Als Grad des Nullpolynoms $p=0$ definiert man $\deg(0)=-\infty$.
+\end{definition}
+Das Produkt und die Summe zweier Polynome sind wieder Polynome und es gilt:
+\begin{itemize}
+	\item $\deg(p+q)\leq \max \{\deg(p),\deg(q)\}$
+	\item $\deg(pq)=\deg(p)+\deg(q)$
+\end{itemize}
+\paragraph{Bemerkung} \ \\
+Die Menge der Polynome $P$ mit Addition und Multiplikation bilden einen kommutativen Ring.\\
+Die Abbildung $\deg: P\setminus \{0\} \to \N$ ist ein Homomorphismus.\\  
+Die Polynome bilden einen unendlich dimensionalen Vektorraum mit den Monomen $e_n(z)=z^n$ als Basis.\\
+Lineare Abbildung $D: p \mapsto p'$ (Ableitung Polynom)
+\begin{theorem}[Polynomdivision]
+	Seien $p, q$ zwei Polynome $q\neq 0$, so existieren zwei eindeutig bestimmte Polynome $t,r$ mit $\deg(r)<\deg(q)$ so, dass $p =q\cdot t + r$
+\end{theorem}
+\prove idk
+\begin{theorem}
+	Ist $z_0$ eine Nullstelle von $p$, so ist $p$ durch $z-z_0$ teilbar, d.h. es existiert ein Polynom $q$ vom Grad $\deg(q)=\deg(p)-1$ mit $p(z)=q(z)\cdot (z-z_0)$
+\end{theorem}
+\prove Nach Satz über Polynomdivision
+\begin{theorem}
+	Jedes Polynom vom Grad $n\geq 1$ besitzt paarweise verschiedene Nullstellen $z_1, \dots, z_j$ und VIelfachheiten $k_1, \dots, k_j$ so, dass $\sum k_j=n$ und $p(z)=c(z-z_1)^{k_1}\cdot \dots \cdot (z-z_j)^{k_j}$
+\end{theorem}
+\prove Man setzt Fundamentalsatz der Algebra voraus, welcher besagt, dass jedes nicht konstante Polynom mindestens eine Nullstelle besitzt. Induktion über Grad des Polynom
+\begin{theorem}[Identitätssatz für Polynome]
+	Seien $p, q$ zwei Polynome vom Grad $n$ und $z_0, \dots, z_n \in \C$ $n+1$ verschiedene Punkte. Dann gilt $p=q \iff p(z_j)=q(z_j)$ für $j=0,\dots, n$. 
+\end{theorem}
+\prove über Grad $p-q$
+\subsection{Potenzreihen}
+\begin{definition}
+	Eine Reihe
+	\begin{align*}
+		f(z)=\sum\limits_{k=0}^{\infty} c_k (z-z_0)^k
+	\end{align*} heißt Potenzreihe mit Koeffizienten $c_k\in \C$ und Entwicklungspunkt $z_0\in \C$.
+\end{definition}
+\paragraph{Bemerkung}
+\begin{itemize}
+	\item jedes Polynom ist eine Potenzreihe
+	\item $f(z_0)=c_0$
+	\item Polynome kann man bzgl. jedes beliebigen Entwicklungspunkt aufschreiben.
+\end{itemize}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
