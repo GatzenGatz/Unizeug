@@ -517,14 +517,14 @@ wobei $m=\frac{a_n+b_n}{2}$. Dann gilt $I_{n+1}\subset I_n$ und $b_n-a_n\to 0$. 
 Beim Rechnen sind folgende unbestimme Ausdrücke zu beachten: $\infty-\infty, 0\cdot \infty, 1^{\infty}, 0^0, \frac{\infty}{\infty}, \infty^0, \frac{0}{0}, \dots$
 \subsection{Zahlenreihen}
 \begin{definition}
-	Sei $(a_n)$ eine Zahlenfolge. Dann heißt $s_n = \sum\limits_{k=1}^n a_k$ die zugehörige Folge von Partialsummen. Ist $(s_n)$ konvergent bzw. bestimmt divergent, so schreibt man $\sum\limits_{k=1}^{\infty}=\lim\limits_{n\to \infty}s_n$.
+	Sei $(a_n)$ eine Zahlenfolge. Dann heißt $s_n = \sum\limits_{k=1}^n a_k$ die zugehörige Folge von Partialsummen. Ist $(s_n)$ konvergent bzw. bestimmt divergent, so schreibt man $\sum\limits_{k=1}^{\infty}a_k=\lim\limits_{n\to \infty}s_n$.
 \end{definition}
 \begin{example}
 	$a_k=(-1)^k$ nicht konvergent und nicht bestimmt divergent
 \end{example}
 \begin{example}
 	$\sum\limits_{k=2}^{\infty}\frac{1}{k(k-1)}$\\
-	Partialsummen betrachten
+	Partialsummen betrachten, Partialbruchzerlegung,Grenzwert 1
 \end{example}
 \paragraph{Bemerkung} Partialbruchzerlegung\\
 \begin{align*}
@@ -537,15 +537,22 @@ Beim Rechnen sind folgende unbestimme Ausdrücke zu beachten: $\infty-\infty, 0\
 	\end{align*}
 	Partialsummen $2^n$ größer als $\frac{1}{2}$ jeweils 
 \end{example}
+\begin{theorem}[Satz von Stolz]
+	Seien $(a_n), (b_n)$ reele Folgen und $\lim a_n =\lim b_n = 0$ und $b_n$ streng monoton fallend. Dann gilt (solang existent):
+	\begin{align*}
+		\lim\limits_{n\to \infty}\frac{a_n}{b_n} = \lim\limits_{n\to \infty} \frac{a_{n+1}-a_n}{b_{n+1}-b_n}
+	\end{align*}
+\end{theorem}
+
 \begin{theorem}[Cauchysches Konvergenzkriterium]
-	Die Reihe $\sum a_k$ ist konvergent genau dann wenn
+	Die Reihe $\sum a_k$ ist konvergent genau dann, wenn
 	\begin{align*}
 		\forall \epsilon >0 \exists n_0\in \N: \forall n \geq m\geq n_0: \left|\sum\limits_{k=m}^n a_k\right|< \epsilon
 	\end{align*}
 \end{theorem}
 \prove Folge der Partialsummen ist konvergent $\iff$ $(s_n)$ ist Cauchyfolge $\iff$ $\forall \epsilon > 0 \exists n_0 \in \N: \forall n \geq m \geq n_0: |s_n-s_m| < \epsilon$ $\iff$ $\forall \epsilon > 0 \exists n_0 \in \N: \forall n \geq m \geq n_0:$
 \begin{align*}
-	\left|\sum\limits_{k=1}^n a_k - \sum\limits_{k=1}^m a_k\right| = \left|\sum\limits_{k=m+1}^n a_k\right| < \epsilon
+	\left|\sum\limits_{k=1}^n a_k - \sum\limits_{k=1}^{m-1} a_k\right| = \left|\sum\limits_{k=m}^n a_k\right| < \epsilon
 \end{align*}
 Für $n=m+1$:
 \begin{align*}
@@ -557,14 +564,98 @@ $a_k \to 0$ ist notwendige nicht hinreichende Bedingung, dass $\sum a_k$ konverg
 \end{theorem}
 \prove Da $\sum\limits_{k=1}^{\infty}b_k$ konvergent, gilt 
 \begin{align*}
-	\forall \epsilon > 0 \exists n_0 \in \N: \forall n \geq m \geq n_0: \sum\limits_{k=m}^{m} b_k = b_m < \epsilon
+	\forall \epsilon > 0 \exists n_0 \in \N: \forall n \geq m > n_0: \sum\limits_{k=m}^{n} b_k < \epsilon
 \end{align*}
 Zu zeigen $s_n:= \sum\limits_{k=1}^n a_k$ ist auch Cauchyfolge:
 \begin{align*}
 	|s_n-s_{m-1}|&=|\sum\limits_{k=m}^n a_k|\\&\leq \sum\limits_{k=m}^n |a_k|\\
 	&\leq \sum\limits_{k=m}^n b_k < \epsilon
 \end{align*} 
+Damit $(s_n)$ Cauchyfolge $\implies$ $\sum\limits_{k=1}^{\infty} a_k$ konvergent
+\begin{theorem}
+	\begin{align*}
+		\sum\limits_{k=0}^{\infty}\frac{1}{k!}=e
+	\end{align*}
+\end{theorem}
+\prove Es gilt
+\begin{align*}
+	\frac{n^k}{k!}\geq \binom{n}{k}
+\end{align*}
+Weiter
+\begin{align*}
+	e&=\lim\limits_{n\to\infty}\left(1+\frac{1}{n}\right)^n\\
+	&=\lim\limits_{n\to\infty} \sum\limits_{k=0}^n \binom{n}{k} 1^{n-k} \left(\frac{1}{n}\right)^k\\
+	&\leq\lim\limits_{n\to\infty} \sum\limits_{k=0}^n \frac{n^k}{k!} \left(\frac{1}{n}\right)^k\\
+	&=\lim\limits_{n\to\infty} \sum\limits_{k=0}^n \frac{1}{k!}
+\end{align*}
+Außerdem $e\geq \lim\limits_{n\to\infty} \sum\limits_{k=0}^n \frac{1}{k!}$ (im Endeffekt auch wieder über Definition und Binomischen Satz)
+\begin{theorem}[Minorantenkriterium]
+	Ist $\sum a_k$ eine divergente Reihe und $|b_k|\geq a_k$ für fast alle $k$, dann ist auch $\sum b_k$ divergent.
+\end{theorem}
+\begin{example}[Geometrische Reihe]
+	Sei $q\in \C$ mit $|q|<1$.
+	\begin{align*}
+		\sum\limits_{k=0}^{\infty} q^k =\frac{1}{1-q}
+	\end{align*}
+\end{example}
+\begin{theorem}[Wurzelkriterium]
+	Ist für fast alle $k\in \N$
+	\begin{enumerateroman}
+	\item 
+	\item 
+	\end{enumerateroman}
+\end{theorem}
+\begin{theorem}[Quotientenkriterium]
+	
+\end{theorem}
 
+
+\begin{theorem}[Verdichtungskriterium]
+	
+\end{theorem}
+
+\begin{theorem}[Leibnitzkriterium]
+	
+\end{theorem}
+
+\begin{theorem}[Umordnung von Reihen]
+	IN jeder konvergenten Reihe können beliebig Klammern gesetzt werden, ohne, dass sich das Konvergenzverhalten ändert.
+\end{theorem}
+\prove Die Partialsumme aös geklammerte Reihe bildet eine Teilfolge der Partialsummen der Ausgangsreihe. Da die FOlge der Partialsummen konvergiert, konvergiert auch jede Teilfolge gegen den gleichen Grenzwert.
+\begin{definition}
+	Sei $(a_k)$ eine Zahlenfolge und $\phi: \N \to \N$ eine bijektive Abbildung. Dann definiert $b_k=a_{\phi(k)}$ eine Zahlenfolge und $\sum\limits_{k=1}^{\infty} b_k=\sum\limits_{k=1}^{\infty} a_{\phi(k)}$ heißt Umordnung der Reihe $\sum a_k$.
+\end{definition}
+\paragraph{Bemerkung} Zu jeder Zahl $x$ existiert eine Umordnung so, dass $\sum\limits_{k=0}^{\infty} a_{\phi(k)}=x$
+\begin{definition}
+	Eine Reihe $\sum a_k$ heißt absolut konvergent, falls $\sum |a_k|$ konvergent. Eine konvergente, aber nicht absolut konvergente Reihe heißt bedingt konvergent. 
+\end{definition}
+\begin{theorem}
+	Jede absolut konvergente Reihe ist konvergent.
+\end{theorem}
+\prove mittels Majorante
+\begin{theorem}
+	Sei $\sum a_k$ eine absolut konvergente Reihe und $\sum a_{\phi(k)}$ eine Umordnung. So ist diese auch absolut konvergent und es gilt
+	\begin{align*}
+		\sum a_k=\sum a_{\phi(k)}
+	\end{align*}
+\end{theorem}
+\paragraph{Bemerkung} Setze $b_k = a_{\phi(k)}$, Grenzwertdefinition.
+\begin{theorem}[Riemanscher Umordnungssatz]
+	Sei $\sum a_k$ eine bedingt konvergente Reihe und $a\in \R$ eine beliebige Zahl. Dann existiert eine Umordnung $\phi: \N \to \N$ mit $\sum a_{\phi(k)}=a$.
+\end{theorem}
+\begin{definition}[Cauchy-Produkt]
+	Für zwei Reihen $\sum a_k, \sum b_k$ heißt
+	\begin{align*}
+		\sum\limits_{k=0}^{\infty} c_k = \sum\limits_{k=0}^{\infty} \sum\limits_{j=0}^k a_jb_{k-j}
+	\end{align*}
+	ihr Cauchyprodukt
+\end{definition}
+\begin{theorem}
+	Seien $\sum a_k, \sum b_k$ konvergente Reihen und $\sum a_k$ sogar absolut konvergent. So ist ihr Cauchyprdukt absolut konvergent und es gilt
+	\begin{align*}
+		\left(\sum a_k\right)\left(\sum b_k\right) =\sum\limits_{k=0}^{\infty} \sum\limits_{j=0}^k a_jb_{k-j}
+	\end{align*}
+\end{theorem}
 
 
 
