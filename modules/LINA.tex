@@ -620,7 +620,7 @@ Speziallfall: Ist $V$ endlich erzeugt, d.h. $\exists S \subseteq V:$ $S$ endlich
 	\item Ist $U\leq V$, so hat jede Basis von $U$ höchstens $n$ Elemente und kann zu einer Basis von $V$ ergänzt werden.
 \end{enumerate}
 \begin{definition}
-		Sei $VV$ eine $K$-VR. Besitzt $V$ endliche Basis $B\subseteq V$, dann nennt man $\dim_K(V):=|B|$ die Dimension des $K$-VRs $V$. Falls $V$ keine endliche Basis besitzt, dann $\dim_K(V):=\infty$.
+		Sei $V$ eine $K$-VR. Besitzt $V$ endliche Basis $B\subseteq V$, dann nennt man $\dim_K(V):=|B|$ die Dimension des $K$-VRs $V$. Falls $V$ keine endliche Basis besitzt, dann $\dim_K(V):=\infty$.
 \end{definition}
 \paragraph{Bemerkung} $V$ $K$-VR. Dann
 \begin{enumerate}
@@ -660,18 +660,61 @@ Speziallfall: Ist $V$ endlich erzeugt, d.h. $\exists S \subseteq V:$ $S$ endlich
 	\end{enumerateroman}
 \end{theorem}
 \prove \begin{enumerateroman}
-\item Eindeutigkeit über Schnitt
+\item Eindeutigkeit über Schnitt $v=u_1+u_2 \land v = \tilde{u_1}+\tilde{u_2}\implies u_1-\tilde{u_1}+u_2-\tilde{u_2}\in U_1 \cap U_2 = \{0\}$
+\item $v=0$ 
 \end{enumerateroman}
-
-
-
-
-
-
-
-
-
-
+\paragraph{Bemerkung} $(U_1\oplus U_2)\oplus U_3= U_1 \oplus (U_2 \oplus U_3)$
+\begin{definition}
+	$V$ $K$-VR $U_1, \dots, U_2 \leq V$. Dann schreibt man
+	\begin{align*}
+		U_1 \oplus \dots \oplus U_n = U_1 + \dots + U_n
+	\end{align*}
+	und nennt $U_1 \oplus \dots \oplus U_n$ direkte Summe, falls $\forall j \in \{1, \dots, n\}: U_j \cap \left(\sum\limits_{k\neq j} U_k \right) = \{0\}$
+\end{definition}
+\begin{theorem}
+	$V$ $K$-VR, $(v_1,\dots ,v_n)$ Basis von $V$, $U_i=K v_i$ für jedes $i\in \{1, \dots, n\}$. Dann $V=U_1\oplus \dots \oplus U_n$.
+\end{theorem}
+\prove Übung!
+\paragraph{Folgerung} Sei $V$ ein $K$-VR mit $\dim_K(V)< \infty$. Dann besitzt jeder Untervektorraum von V ein lineares Komplement in $V$.
+\prove Sei $U\leq V$ und $(v_1,\dots ,v_m)$ Basis des $K$-VRs $U$. Es existieren $v_{m+1},\dots ,v_{m+n}\in V$ derart, dass $(v_1, \dots , v_{m+n})$ Basis von $V$. Damit existiert lineares Komplement (diskrete Summe aller Untervektorräume)
+\section{Lineare Abbildungen}
+\begin{definition}
+	Seien $V, W$ Vektorräume über demselben Körper $K$. Eine Abbildung $f: V\to W$ heißt linear oder (Vektorraum)-Homomorphismus, wenn gilt:
+	\begin{enumerate}
+		\item $\forall u,v \in V: f(u+v)=f(u)+f(v)$
+		\item $\forall \lambda \in K\ \forall v \in V: f(\lambda v)=\lambda f(v)$
+	\end{enumerate}
+	Eine lineare Abbildung $f: V\to W$ heißt Isomorphismus, falls $f$ bijektiv ist. Dann nennt man $V$ und $W$ isomorph ($V\cong W$).
+\end{definition}
+\paragraph{Weitere Bezeichnungen}\ \\
+Ein Endomorphismus von $V$ ist eine lineare Abbildung $f: V\to V$. Ein Automorphismus von $V$ ist ein Isomorphismus $f:V \to V$. Lineare Abbildung $f: V \to W$ Monomorphismus, wenn injektiv, bzw Epimorphismus, wenn surjektiv.
+\begin{definition}[Homomorphismus]
+	%TODO
+\end{definition}
+\begin{lemma}
+	$U,V,W$ $K$-VR. Dann gilt:
+	\begin{itemize}
+		\item $\mathrm{id}_V: V\to V, v\mapsto v$ ist linear.
+		\item Sind $g: U \to V$ und $h: V \to W$ linear, dann auch $g\circ h: U\to W$ linear.
+		\item Ist $f:V\to W$ Isomorphismus, dann auch $f^{-1}: W\to V$ Isomorphismus.
+	\end{itemize}
+\end{lemma}
+\prove Übung (3. mit $\mathrm{id}$)
+\paragraph{Bemerkung} $V,W$ $K$-VR. Dann bildet die Menge
+\begin{align*}
+	\mathrm{Hom}(V,W):= \{f \in W^V \mid f:V \to W\ \text{linear}\}
+\end{align*}
+aller linearen Abbildung von $V$ nach $W$ einen $K$-VR mit Addition und Skalarmultiplikation.
+\begin{lemma}
+	$V,W$ $K$-VR, $f:V\to W$ linear. Dann:
+	\begin{itemize}
+		\item $f(0_V)=0_W$
+		\item $\forall v \in V: f(-v)=-f(v)$
+		\item $\forall U \leq V: f(U) \leq W$
+		\item $\forall U \leq W: f^{-1}(U) \leq V$
+	\end{itemize} 
+\end{lemma}
+\prove Übung (UVR Axiome)
 
 
 

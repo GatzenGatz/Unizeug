@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.10.12)  1 DEC 2026 09:18
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.12.5)  6 DEC 2026 13:32
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -828,9 +828,9 @@ Overfull \hbox (16.00471pt too wide) in paragraph at lines 629--630
 []\T1/cmr/m/n/12 Ist $\OML/cmm/m/it/12 U \OMS/cmsy/m/n/12 ^^T \OML/cmm/m/it/12 V$\T1/cmr/m/n/12 , dann $[][]\OT1/cmr/m/n/12 (\OML/cmm/m/it/12 U\OT1/cmr/m/n/12 ) \OMS/cmsy/m/n/12 ^^T [][]\OT1/cmr/m/n/12 (\OML/cmm/m/it/12 V\OT1/cmr/m/n/12 )$ \T1/cmr/m/n/12 und für end-li-che Di-men-si-on $[][]\OT1/cmr/m/n/12 (\OML/cmm/m/it/12 U\OT1/cmr/m/n/12 ) = [][](\OML/cmm/m/it/12 V\OT1/cmr/m/n/12 )  =[]\OMS/cmsy/m/n/12 )
  []
 
-[16]) [17] [18]
+[16] [17]) [18] [19] [20]
 \c@ttl@toc@modules/ANA.tex=\count378
- (./main.ptc) [19
+ (./main.ptc) [21
 
 
 ] (./modules/ANA.tex
@@ -929,22 +929,22 @@ l.545 \end{theorem}
 pdfTeX warning (ext4): destination with the same identifier (name{page.14}) has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.579 \end{theorem}
+l.581 \end{theorem}
                     [14]
 pdfTeX warning (ext4): destination with the same identifier (name{page.15}) has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.623 \end{theorem}
-                    [15]
+l.616 	\item k
+              onvergent falls $\varlimsup \sqrt[k]{|a_k|}<1$, [15]
 pdfTeX warning (ext4): destination with the same identifier (name{page.16}) has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.658 \end{theorem}
+l.656 \end{theorem}
                     [16]
 pdfTeX warning (ext4): destination with the same identifier (name{page.17}) has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.691 \end{theorem}
+l.701 \end{theorem}
                     [17])
 pdfTeX warning (ext4): destination with the same identifier (name{page.18}) has been already used, duplicate ignored
 <to be read again> 
@@ -957,7 +957,12 @@ pdfTeX warning (ext4): destination with the same identifier (name{page.19}) has 
 l.16 ...n, Programmierung}{Prof. Bastian Pfleging}
                                                    [19]
 \c@ttl@toc@modules/ALDAP.tex=\count379
- (./main.ptc) [20
+ (./main.ptc)
+pdfTeX warning (ext4): destination with the same identifier (name{page.20}) has been already used, duplicate ignored
+<to be read again> 
+                   \relax 
+l.16 ...n, Programmierung}{Prof. Bastian Pfleging}
+                                                   [20
 
 
 ] (./modules/ALDAP.tex)
@@ -1108,21 +1113,21 @@ LaTeX2e <2025-11-01>
 L3 programming layer <2026-03-20>
  ***********
 Package rerunfilecheck Info: File `main.out' has not changed.
-(rerunfilecheck)             Checksum: 05530FBD7BA9F3F4C066B2B898BE8188;7458.
+(rerunfilecheck)             Checksum: E3E7BB27DAC6ED7B88170BB7311EBCCA;7616.
  ) 
 Here is how much of TeX's memory you used:
- 36677 strings out of 467363
- 818196 string characters out of 5419000
+ 36710 strings out of 467363
+ 818707 string characters out of 5419001
  1264272 words of memory out of 6000000
- 64850 multiletter control sequences out of 15000+600000
+ 64857 multiletter control sequences out of 15000+600000
  645495 words of font info for 81 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
  138i,20n,135p,865b,1449s stack positions out of 10000i,1000n,20000p,200000b,200000s
 </usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmex10.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi12.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi6.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi8.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmr12.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmr6.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmr8.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy10.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy6.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy8.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/symbols/msam10.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/symbols/msbm10.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/cm-super/sfbx1200.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/cm-super/sfbx1440.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/cm-super/sfbx1728.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/cm-super/sfbx2488.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/cm-super/sfrm0800.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/cm-super/sfrm1200.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/cm-super/sfrm1440.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/cm-super/sfti1095.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/cm-super/sfti1200.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/wasy-type1/wasy10.pfb>
-Output written on main.pdf (56 pages, 487629 bytes).
+Output written on main.pdf (58 pages, 496120 bytes).
 PDF statistics:
- 979 PDF objects out of 1000 (max. 8388607)
- 861 compressed objects within 9 object streams
- 387 named destinations out of 1000 (max. 500000)
- 397 words of extra memory for PDF output out of 10000 (max. 10000000)
+ 1020 PDF objects out of 1200 (max. 8388607)
+ 900 compressed objects within 9 object streams
+ 413 named destinations out of 1000 (max. 500000)
+ 405 words of extra memory for PDF output out of 10000 (max. 10000000)
 

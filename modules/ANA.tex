@@ -552,13 +552,15 @@ Beim Rechnen sind folgende unbestimme Ausdrücke zu beachten: $\infty-\infty, 0\
 \end{theorem}
 \prove Folge der Partialsummen ist konvergent $\iff$ $(s_n)$ ist Cauchyfolge $\iff$ $\forall \epsilon > 0 \exists n_0 \in \N: \forall n \geq m \geq n_0: |s_n-s_m| < \epsilon$ $\iff$ $\forall \epsilon > 0 \exists n_0 \in \N: \forall n \geq m \geq n_0:$
 \begin{align*}
-	\left|\sum\limits_{k=1}^n a_k - \sum\limits_{k=1}^{m-1} a_k\right| = \left|\sum\limits_{k=m}^n a_k\right| < \epsilon
+	\left|\sum\limits_{k=1}^n a_k - \sum\limits_{k=1}^{m} a_k\right| = \left|\sum\limits_{k=m+1}^n a_k\right| < \epsilon
 \end{align*}
 Für $n=m+1$:
 \begin{align*}
 	\left|\sum a_k\right|=|a_n|<\epsilon
 \end{align*}
-$a_k \to 0$ ist notwendige nicht hinreichende Bedingung, dass $\sum a_k$ konvergent
+\begin{theorem}[Notwendiges Konvergenzkriterium]
+	$a_k \to 0$ ist notwendige nicht hinreichende Bedingung, dass $\sum a_k$ konvergent
+\end{theorem}
 \begin{theorem}[Majorantenkriterium]
 	Ist $\sum\limits_{k=1}^{\infty} b_k$ eine konvergente Reihe und $|a_k|\leq b_k$ für fast alle $k$, dann ist auch $\sum\limits_{k=1}^{\infty}a_k$ konvergent.
 \end{theorem}
@@ -595,19 +597,39 @@ Außerdem $e\geq \lim\limits_{n\to\infty} \sum\limits_{k=0}^n \frac{1}{k!}$ (im 
 \begin{example}[Geometrische Reihe]
 	Sei $q\in \C$ mit $|q|<1$.
 	\begin{align*}
-		\sum\limits_{k=0}^{\infty} q^k =\frac{1}{1-q}
+		\sum\limits_{k=0}^{\infty} q^k = \frac{1}{1-q}
 	\end{align*}
 \end{example}
 \begin{theorem}[Wurzelkriterium]
 	Ist für fast alle $k\in \N$
 	\begin{enumerateroman}
-	\item 
-	\item 
+	\item $\sqrt[k]{|a_k|}\leq q < 1 \implies \sum a_k$ konvergent
+	\item $\sqrt[k]{|a_k|} \geq 1$ für unendlich viele $\implies \sum a_k$ divergent
 	\end{enumerateroman}
 \end{theorem}
+\prove \begin{itemize}
+	\item Majorantenkriterium über Geometrische Reihe für $q$
+	\item Notwendiges Konvergenzkriterium nicht erfüllt
+\end{itemize}
+\paragraph{Bemerkung} Um das Wurzelkriterium anzuwenden genügt es das Verhalten von $\sqrt[k]{|a_k|}$ für $k \to \infty$ zu betrachten:
+\begin{itemize}
+	\item konvergent falls $\varlimsup \sqrt[k]{|a_k|}<1$, 
+	\item divergent $<1$, 
+	\item sonst nicht bestimmbar
+\end{itemize}
 \begin{theorem}[Quotientenkriterium]
-	
+	Ist für fast alle $k$
+	\begin{enumerateroman}
+		\item $\left|\frac{a_{k+1}}{a_k}\right|\leq q < 1 \implies \sum a_k$ konvergent
+		\item $\left|\frac{a_{k+1}}{a_k}\right| \geq 1 \implies \sum a_k$ divergent
+	\end{enumerateroman}
 \end{theorem}
+\prove \begin{itemize}
+	\item Für fast alle $k: |a_k| = \left|a_{k-1}\frac{a_k}{a_{k-1}}\right|\leq |a_1|\cdot q^{k-1}$, dann Majorantenkriterium über Geometrische Reihe für $q$
+	\item $a_k$ ist nicht Nullfolge $\implies$ divegiert
+\end{itemize}
+\paragraph{Bemerkung} 
+
 
 
 \begin{theorem}[Verdichtungskriterium]
@@ -619,7 +641,7 @@ Außerdem $e\geq \lim\limits_{n\to\infty} \sum\limits_{k=0}^n \frac{1}{k!}$ (im 
 \end{theorem}
 
 \begin{theorem}[Umordnung von Reihen]
-	IN jeder konvergenten Reihe können beliebig Klammern gesetzt werden, ohne, dass sich das Konvergenzverhalten ändert.
+	In jeder konvergenten Reihe können beliebig Klammern gesetzt werden, ohne, dass sich das Konvergenzverhalten ändert.
 \end{theorem}
 \prove Die Partialsumme aös geklammerte Reihe bildet eine Teilfolge der Partialsummen der Ausgangsreihe. Da die FOlge der Partialsummen konvergiert, konvergiert auch jede Teilfolge gegen den gleichen Grenzwert.
 \begin{definition}
