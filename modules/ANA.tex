@@ -616,7 +616,7 @@ Außerdem $e\geq \lim\limits_{n\to\infty} \sum\limits_{k=0}^n \frac{1}{k!}$ (im 
 	\item konvergent falls $\varlimsup \sqrt[k]{|a_k|}<1$, 
 	\item divergent $<1$, 
 	\item sonst nicht bestimmbar
-\end{itemize}
+\end{itemize}\
 \begin{theorem}[Quotientenkriterium]
 	Ist für fast alle $k$
 	\begin{enumerateroman}
@@ -628,26 +628,75 @@ Außerdem $e\geq \lim\limits_{n\to\infty} \sum\limits_{k=0}^n \frac{1}{k!}$ (im 
 	\item Für fast alle $k: |a_k| = \left|a_{k-1}\frac{a_k}{a_{k-1}}\right|\leq |a_1|\cdot q^{k-1}$, dann Majorantenkriterium über Geometrische Reihe für $q$
 	\item $a_k$ ist nicht Nullfolge $\implies$ divegiert
 \end{itemize}
-\paragraph{Bemerkung} 
-
-
-
+\paragraph{Bemerkung} Es gilt
+\begin{itemize}
+	\item $\varlimsup \left|a_{k-1}\frac{a_k}{a_{k-1}}\right| < 1 \implies$ Reihe konvergent
+	\item $\varlimsup \left|a_{k-1}\frac{a_k}{a_{k-1}}\right| > 1 \implies$ Reihe divergent
+	\item sonst keine Aussage
+\end{itemize}\
+\begin{lemma}
+	Sei $a_k\geq 0$. Dann $\sum a_k$ konvergent $\iff s_n$ Folge der Partialsummen beschränkt
+\end{lemma}
+\prove siehe Monotonie und Konvergenz
 \begin{theorem}[Verdichtungskriterium]
-	
+	Sei $a_k\geq 0$ monoton fallend. Dann
+	\begin{align*}
+		\sum\limits_{k=1}^{\infty} a_k\ \text{konv}\iff \sum\limits_{k=0}^{\infty} 2^k a_{2^k}\ \text{konv}
+	\end{align*}
 \end{theorem}
-
+\prove Nach Lemma sind beide genau dann konvergent, wenn ihre Partialsummen $s_n, t_n$ beschränkt sind.\\
+\begin{itemize}
+	\item[$\Leftarrow$] Für $n\leq 2^{m+1}-1$ gilt:
+\begin{align*}
+	s_n&\leq s_{2^{m+1}-1}\\
+	&\leq \sum\limits_{k=0}^m2^k a_{2^k}\\
+	&= t_m
+\end{align*} 
+\item[$\Rightarrow$] Umgekehrt gilt für $n> 2^m: 2s_n \geq t_m$
+\end{itemize}
+$\implies$ $s_n$ beschränkt $\iff$  $t_m$ beschränkt
+\begin{theorem}
+	\begin{align*}
+		\sum\limits_{k=1}^{\infty} \frac{1}{k^{\alpha}}\ \text{konv} \iff \alpha > 1
+	\end{align*}
+\end{theorem}
+\prove Für $\alpha \leq 0$ ist $a_k=k^{-\alpha}$ keine Nullfolge.\\
+Für $\alpha > 0$ ist $a_k$ monoton fallend. Nach Verdichtunskriterium ist $\sum a_k$ konvergent, wenn $\sum 2^k a_{2^k}$ konvergent ist.
+\begin{align*}
+	\sum\limits_{k=0}^{\infty} 2^k a_{2^k} &= \sum 2^k \frac{1}{2^{k\alpha}}\\
+	&= \sum \left(2^{1-\alpha}\right)^k
+\end{align*}
+ist geometrische Reihe, konvergiert genau dann, wenn $2^{1-\alpha}<1 \implies 1-\alpha<0 \implies \alpha > 1$
+\paragraph{Bemerkung}
+\begin{itemize}
+	\item $\sum \frac{1}{n}$ divergent
+	\item $\sum \frac{1}{n\log(n)}$ divergent
+	\item $\sum \frac{1}{n(\log(n))^{\alpha}}$ für $\alpha > 1$ konvergent
+\end{itemize}
 \begin{theorem}[Leibnitzkriterium]
-	
+	Sei $a_k$ monoton Nullfolge. Dann ist
+	\begin{align*}
+		s = \sum\limits_{k=0}^{\infty} (-1)^k a_k
+	\end{align*}
+	konvergent und es gilt $|s-s_n|\leq |a_{n+1}|$
+\end{theorem}
+\prove Obda sei $a_k \geq 0$ Dann gilt für die ungeraden Partialsummen $s_{2n+1}=s_{2n-1}+(a_{2n}-a_{2n+1})$ $\implies s_{2n+1}$ monoton wachsend und beschränkt ($-a_{2k-1}+a_{2k}\leq 0$) $\implies s_{2n+1}$ konvergent $\implies s_{2n}$ konvergent $\implies s$ in immer kleineren Intervallen, Rest sei dem Leser überlassen.
+\begin{theorem}
+	Seien $\sum a_k, \sum b_k$ konvergente Reihen und $c\in \C$. Dann konvergieren auch die Reihen
+	\begin{enumerateroman}
+		\item $\sum a_k \pm b_k$
+		\item $\sum c \cdot a_k$
+	\end{enumerateroman}
 \end{theorem}
 
+\subsection{Umordnung von Reihen}
 \begin{theorem}[Umordnung von Reihen]
-	In jeder konvergenten Reihe können beliebig Klammern gesetzt werden, ohne, dass sich das Konvergenzverhalten ändert.
+	In jeder konvergenten Reihe können beliebig Klammern gesetzt werden, ohne dass sich das Konvergenzverhalten ändert.
 \end{theorem}
-\prove Die Partialsumme aös geklammerte Reihe bildet eine Teilfolge der Partialsummen der Ausgangsreihe. Da die FOlge der Partialsummen konvergiert, konvergiert auch jede Teilfolge gegen den gleichen Grenzwert.
+\prove Die Partialsumme als geklammerte Reihe bildet eine Teilfolge der Partialsummen der Ausgangsreihe. Da die Folge der Partialsummen konvergiert, konvergiert auch jede Teilfolge gegen den gleichen Grenzwert.
 \begin{definition}
 	Sei $(a_k)$ eine Zahlenfolge und $\phi: \N \to \N$ eine bijektive Abbildung. Dann definiert $b_k=a_{\phi(k)}$ eine Zahlenfolge und $\sum\limits_{k=1}^{\infty} b_k=\sum\limits_{k=1}^{\infty} a_{\phi(k)}$ heißt Umordnung der Reihe $\sum a_k$.
 \end{definition}
-\paragraph{Bemerkung} Zu jeder Zahl $x$ existiert eine Umordnung so, dass $\sum\limits_{k=0}^{\infty} a_{\phi(k)}=x$
 \begin{definition}
 	Eine Reihe $\sum a_k$ heißt absolut konvergent, falls $\sum |a_k|$ konvergent. Eine konvergente, aber nicht absolut konvergente Reihe heißt bedingt konvergent. 
 \end{definition}
@@ -673,12 +722,12 @@ Außerdem $e\geq \lim\limits_{n\to\infty} \sum\limits_{k=0}^n \frac{1}{k!}$ (im 
 	ihr Cauchyprodukt
 \end{definition}
 \begin{theorem}
-	Seien $\sum a_k, \sum b_k$ konvergente Reihen und $\sum a_k$ sogar absolut konvergent. So ist ihr Cauchyprdukt absolut konvergent und es gilt
+	Seien $\sum a_k, \sum b_k$ konvergente Reihen und $\sum a_k$ sogar absolut konvergent. So ist ihr Cauchyprodukt absolut konvergent und es gilt
 	\begin{align*}
 		\left(\sum a_k\right)\left(\sum b_k\right) =\sum\limits_{k=0}^{\infty} \sum\limits_{j=0}^k a_jb_{k-j}
 	\end{align*}
 \end{theorem}
-
+\prove idk
 
 \subsection{Polynome}
 \begin{definition}
@@ -705,7 +754,7 @@ Lineare Abbildung $D: p \mapsto p'$ (Ableitung Polynom)
 \end{theorem}
 \prove Nach Satz über Polynomdivision
 \begin{theorem}
-	Jedes Polynom vom Grad $n\geq 1$ besitzt paarweise verschiedene Nullstellen $z_1, \dots, z_j$ und VIelfachheiten $k_1, \dots, k_j$ so, dass $\sum k_j=n$ und $p(z)=c(z-z_1)^{k_1}\cdot \dots \cdot (z-z_j)^{k_j}$
+	Jedes Polynom vom Grad $n\geq 1$ besitzt paarweise verschiedene Nullstellen $z_1, \dots, z_j$ und Vielfachheiten $k_1, \dots, k_j$ so, dass $\sum k_j=n$ und $p(z)=c(z-z_1)^{k_1}\cdot \dots \cdot (z-z_j)^{k_j}$
 \end{theorem}
 \prove Man setzt Fundamentalsatz der Algebra voraus, welcher besagt, dass jedes nicht konstante Polynom mindestens eine Nullstelle besitzt. Induktion über Grad des Polynom
 \begin{theorem}[Identitätssatz für Polynome]
@@ -725,10 +774,31 @@ Lineare Abbildung $D: p \mapsto p'$ (Ableitung Polynom)
 	\item $f(z_0)=c_0$
 	\item Polynome kann man bzgl. jedes beliebigen Entwicklungspunkt aufschreiben.
 \end{itemize}
-
-
-
-
+\begin{theorem}[Konvergenzradius]
+	Es sei $\gamma = \varlimsup \sqrt[k]{|c_k|}$ und
+	\begin{align*}
+		R=\begin{cases}
+			\infty&\text{für $\gamma =0$}\\
+			\frac{1}{\gamma}&\text{für $0<\gamma < \infty$}\\
+			0&\text{für $\gamma = \infty$}
+		\end{cases}
+	\end{align*}
+	Dann ist die Reihe $\sum\limits_{k=0}^{\infty}c_k(z-z_0)^k$ für alle $z\in \C$ mit $|z-z_0|<R$ konvergent und für $|z-z_0|>R$ divergent.
+\end{theorem}
+\prove Wurzelkriterium. Wegen $\varlimsup\limits_{k \to \infty}\sqrt[k]{|c_k(z-z_0)^k|}=|z-z_0|\varlimsup\limits_{k\to\infty}\sqrt[k]{|c_k|}=|z-z_0|\gamma$. Reihe konvergent, falls $|z-z_0|\gamma < 1 \iff |z-z_0| < \frac{1}{\gamma}$, divergent analog
+\paragraph{Bemerkung} Für $|z-z_0|=R$ kann absolute Konvergenz, bedingte oder Divergenz vorliegen.
+\begin{example}
+	\begin{itemize}
+		\item Jedes Polynom ist eine Potenzreihe mit Konvergenzradius $R=\infty$.
+		\item Die geometrische Reihe $f(z)=\sum z^k$ hat Konvergenzradius $R=1$.
+		\item $\sum \frac{1}{k}(z-0)^k$ für $z=1$ divergent und $z=-1$ konvergent.
+		\item Exponentialfunktion $\sum\limits_{k=0}^{\infty} \frac{z^k}{k!}$. Quotientenkriterium $\implies$ Reihe ist konvergent für alle $z\in \C$, d.h. $R=\infty$.
+	\end{itemize}
+\end{example}
+\begin{theorem}
+	Für alle $x,y\in\C$ gilt $\exp(x+y)=\exp(x)\exp(y)$
+\end{theorem}
+\prove Cauchyprodukt, dann ziemlich direkt
 
 
 
