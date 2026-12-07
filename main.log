@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.12.5)  7 DEC 2026 08:40
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.12.5)  7 DEC 2026 19:23
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -690,7 +690,7 @@ Package scrlayer-scrpage Warning: It seems that package `titlesec' is used
 )
 
 Package scrlayer-scrpage Warning: replacing deprecated \clearscrheadfoot by
-(scrlayer-scrpage)                \clearpairofpagestyles on input line 170.
+(scrlayer-scrpage)                \clearpairofpagestyles on input line 171.
 
 ) (./main.aux
 Package babel Info: 'ngerman' activates 'german' shorthands.
@@ -824,13 +824,18 @@ Overfull \hbox (11.91545pt too wide) in paragraph at lines 271--273
 Package tcolorbox Warning: Using nobreak failed. Try to enlarge `lines before break' or set page breaks manually on input line 381.
 
 [10] [11] [12] [13] [14] [15]
-Overfull \hbox (16.00471pt too wide) in paragraph at lines 629--630
+Overfull \hbox (16.00471pt too wide) in paragraph at lines 625--626
 []\T1/cmr/m/n/12 Ist $\OML/cmm/m/it/12 U \OMS/cmsy/m/n/12 ^^T \OML/cmm/m/it/12 V$\T1/cmr/m/n/12 , dann $[][]\OT1/cmr/m/n/12 (\OML/cmm/m/it/12 U\OT1/cmr/m/n/12 ) \OMS/cmsy/m/n/12 ^^T [][]\OT1/cmr/m/n/12 (\OML/cmm/m/it/12 V\OT1/cmr/m/n/12 )$ \T1/cmr/m/n/12 und für end-li-che Di-men-si-on $[][]\OT1/cmr/m/n/12 (\OML/cmm/m/it/12 U\OT1/cmr/m/n/12 ) = [][](\OML/cmm/m/it/12 V\OT1/cmr/m/n/12 )  =[]\OMS/cmsy/m/n/12 )
  []
 
-[16] [17]) [18] [19] [20]
+[16] [17] [18]
+Overfull \hbox (10.2929pt too wide) in paragraph at lines 731--734
+\T1/cmr/m/n/12 Lineare Un-ab-hän-gig-keit: Sei-en $\OML/cmm/m/it/12 ^^U[]; [] ; ^^U[] \OMS/cmsy/m/n/12 2 \OML/cmm/m/it/12 K$ \T1/cmr/m/n/12 mit $[] \OML/cmm/m/it/12 ^^U[]w[] \OT1/cmr/m/n/12 = 0$\T1/cmr/m/n/12 . Dann $\OML/cmm/m/it/12 f\OT1/cmr/m/n/12 ([] \OML/cmm/m/it/12 ^^U[]v[]\OT1/cmr/m/n/12 ) = [] \OML/cmm/m/it/12 ^^U[]f\OT1/cmr/m/n/12 (\OML/cmm/m/it/12 v[]\OT1/cmr/m/n/12 )$
+ []
+
+[19]) [20] [21]
 \c@ttl@toc@modules/ANA.tex=\count378
- (./main.ptc) [21
+ (./main.ptc) [22
 
 
 ] (./modules/ANA.tex
@@ -886,14 +891,4 @@ pdfTeX warning (ext4): destination with the same identifier (name{page.8}) has b
                    \relax 
 l.365 \end{example}
                     [8]
-pdfTeX warning (ext4): destination with the same identifier (name{page.9}) has been already used, duplicate ignored
-<to be read again> 
-                   \relax 
-l.392 \end{theorem}
-                    [9]
-pdfTeX warning (ext4): destination with the same identifier (name{page.10}) has been already used, duplicate ignored
-<to be read again> 
-                   \relax 
-l.434 	\end{align*}
-                    [10]
-pdfTeX warning (ext4): destination with the same 
+pdfTeX

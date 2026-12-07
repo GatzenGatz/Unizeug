@@ -489,10 +489,6 @@ Unter Vereinigung kein UVR gegeben.
 \begin{definition}
 	$V$ $\K$-VR.
 \begin{enumerate}
-	\item 
-	\item 
-\end{enumerate}
-	\begin{enumerate}
 		\item Für $S, T\subseteq V$ sei $S+T:=\{u+v\mid u\in S, v\in T\}$ FÜr $v\in V$ sei $Kv:=\{\lambda v\mid \lambda \in \K\}$. Für $m, n\in \N, m\leq n, v_m , \dots , v_n \in V$ definiert man die Summe $\sum\limits_{i=m}^n v_i \in V$ mittels Rekursion. Für $m, n \in \N$ mit $m>n$ sei $\sum\limits_{i=m}^n v_i=0$
 		\item Für $n\in\N$, $v_1,\dots,v_n\in V$ und $\lambda_1,\dots,\lambda_n\in\K$ heißt
 		\begin{align*}
@@ -555,9 +551,9 @@ Unter Vereinigung kein UVR gegeben.
 \begin{example}
 	Im $\R$-VR $\R^2$:
 	\begin{itemize}
-		\item $((0,1)^T, (1,0)^T)$ linear unabhängig.
-		\item $((1,2)^T, (2,4)^T)$ linear abhängig.
-		\item $((1,2)^T, (\pi, 2\pi)^T)$ linear abhängig im $\R$-VR $\R^2$, aber linear unabhängig im $Q$-VR $\R^2$.
+		\item $((0,1)\T, (1,0)\T)$ linear unabhängig.
+		\item $((1,2)\T, (2,4)\T)$ linear abhängig.
+		\item $((1,2)\T, (\pi, 2\pi)\T)$ linear abhängig im $\R$-VR $\R^2$, aber linear unabhängig im $Q$-VR $\R^2$.
 		\item Je drei Vektoren im $\R$-VR $\R^2$ sind linear abhängig
 	\end{itemize}
 \end{example}
@@ -565,7 +561,7 @@ Unter Vereinigung kein UVR gegeben.
 \begin{definition}
 	$V$ $K$-VR. Eine Teilmenge $B\subseteq V$ heißt Basis von $V$:
 	\begin{enumerateroman}
-	\item $B$ is linear unabhängig
+	\item $B$ ist linear unabhängig
 	\item $B$ ist Erzeugendensystem von $V$ ($\mathrm{Lin}_V(B)=V$)
 	\end{enumerateroman}
 	Ein Tupel $B=(v_1, \dots, v_n)\in V^n$ mit $n\in \N$ heißt geordnete Basis von $V$:
@@ -601,7 +597,7 @@ Sei $B$ maximal linear unabhängig in $V$. Zu zeigen: $B$ Basis von $V$. Widersp
 \end{theorem}
 \prove Sei $V$ $K$-VR.\\
 Speziallfall: Ist $V$ endlich erzeugt, d.h. $\exists S \subseteq V:$ $S$ endlich $\land$ $V=\mathrm{Lin}_V(S)$, dann enthält $S$ ein minimales Erzeugendenystem $B$ von $V$. Dann ist $B$ Basis von $V$. Allgemeiner Fall (nicht notwendigerweise endlich) benötigt Lemma von Zorn (äquivalent zum Auswahlaxiom).
-\paragraph{Bemerkung} $K$ endlicher Körper, $q:=|K|$. Hat ein $K$-VR $V$ eine Basis mit $n$ ELementen, dann  $|V|=|K^n|=|K|^n=q^n$, also hat jede Basis von $V$ genau $n$ Elemente. DIese Beobachtung lässt sich auf Vektorräume über beliebigen Körpern verallgmeinern.
+\paragraph{Bemerkung} $K$ endlicher Körper, $q:=|K|$. Hat ein $K$-VR $V$ eine Basis mit $n$ Elementen, dann  $|V|=|K^n|=|K|^n=q^n$, also hat jede Basis von $V$ genau $n$ Elemente. DIese Beobachtung lässt sich auf Vektorräume über beliebigen Körpern verallgmeinern.
 \begin{lemma}[Austauschlemma]
 	$V$ $K$-VR. Sei $(v_1,\dots,v_n)$ Basis von $V$, $\lambda_1, \dots, \lambda_n \in K$ und $w=\lambda_1v_1+\dots+\lambda_nv_n$. Dann lässt sich ein Element der Basis für das $\lambda_j\neq 0$ $v_j$ mit $w$ austauschen.
 \end{lemma}
@@ -689,7 +685,7 @@ Speziallfall: Ist $V$ endlich erzeugt, d.h. $\exists S \subseteq V:$ $S$ endlich
 \paragraph{Weitere Bezeichnungen}\ \\
 Ein Endomorphismus von $V$ ist eine lineare Abbildung $f: V\to V$. Ein Automorphismus von $V$ ist ein Isomorphismus $f:V \to V$. Lineare Abbildung $f: V \to W$ Monomorphismus, wenn injektiv, bzw Epimorphismus, wenn surjektiv.
 \begin{definition}[Homomorphismus]
-	%TODO
+	Abbildungen, die die mathematische Struktur erhalten bzw. damit verträglich (strukturtreu) ind.
 \end{definition}
 \begin{lemma}
 	$U,V,W$ $K$-VR. Dann gilt:
@@ -716,6 +712,61 @@ aller linearen Abbildung von $V$ nach $W$ einen $K$-VR mit Addition und Skalarmu
 \end{lemma}
 \prove Übung (UVR Axiome)
 
+
+
+Eindeutigkeit: Sei auch $g: V\to W $ linear mit $g(v_j)=w_j$ für jedes $j\in \{1,\dots, n\}$. Sei $v\in V$. Da $(v_1, \dots, v_n)$ Basis von $V$, existieren $\lambda_1, \dots, \lambda_n \in K$ mit $v=\sum \lambda_iv_i$. Nun 
+\begin{align*}
+	f(v)&=f(\sum \lambda_iv_i)\\
+	&=\sum \lambda_i f(v_i)\\
+	&= g(v)
+\end{align*}
+
+\begin{theorem}[Dimensionsformel für lineare Abbildungen]
+	Sei $V, W$ $K$-Vektorräume, $n:=\dim(V)<\infty$, $f:V\to W$ linear. Dann $\mathrm{rk}(f)+\mathrm{def}(f)=n$.
+\end{theorem}
+\prove Sei $(v_1, \dots, v_m)$ Basis von $\mathrm{Ker}(f)$. Nach Basisergänzungssatz existieren $v_{m+1},\dots, v_n \in V$ derart, dass $(v_1, \dots, v_n)$ Basis von $V$. Sei $k:=n-m$. Für jedes $j\in \{1, \dots, k\}$ sei $w_j:=f(v_{m+j})\in W$. Man zeigt $(w_1, \dots, w_k)$ Basis vom $\mathrm{Im}(f)$ (*). Daraus folgt nämlich 
+\begin{align*}
+	\mathrm{rk}(f)&=\dim(\mathrm{Im}(f))\\
+	&=n-m=n-\dim(\mathrm{Ker}(f)=n-\mathrm{def}(f))
+\end{align*}
+Beweis von (*):\\ Erzeugendensystem: $\mathrm{Im}(f)=f(\mathrm{Lin}(v_1, \dots, v_n))=\mathrm{Lin}(f(v_1),\dots, f(v_n))=\mathrm{Lin}(w_1, \dots, w_n)$\\
+Lineare Unabhängigkeit: Seien $\lambda_1, \dots, \lambda_k \in K$ mit $\sum \lambda_iw_i=0$. Dann $f(\sum\lambda_iv_{m+i})=\sum \lambda_i f(v_{m+i})$ im Kern von $f$. Da $(v_1, \dots, v_m)$ Basis von $\mathrm{Ker}(f)$ existieren $\mu_1, \dots, \mu_m \in K$ mit 
+\begin{align*}
+	\sum \lambda_i v_{m+i}&=\sum \mu_iv_i\\
+\implies \sum \mu_iv_i +\sum \lambda_iv_{m+1}
+\end{align*}
+Daher $\mu_i=\lambda_j=0$ wegen linearer Unabhängigkeit von $(v_1, \dots, v_n)$.
+\paragraph{Folgerung} $V,W$ $K$-VR, $\dim(v)=\dim(W)< \infty$, $f: V\to W$ linear. Dann äquivalent:
+\begin{itemize}
+	\item $f$ surjektiv
+	\item $f$ injektiv
+	\item $f$ bijektiv
+\end{itemize}
+\prove Sei $n:=\dim(V)=\dim(W)<\infty$. Dann:
+\begin{align*}
+	f\ \text{surjektiv} &\iff \mathrm{Im}(f)=W\\
+	&\iff \dim(\mathrm{Im}(f))=n\\
+	&\iff \mathrm{rk}(f)=n\\
+	&\iff \mathrm{def}(f)=0\\
+	&\iff \dim(\mathrm{Ker}(f))=0\\
+	&\iff \mathrm{Ker}(f)=\{0\}\\
+	&\iff f\ \text{injektiv}
+\end{align*}
+\begin{definition}[Faktorräume]
+	$V$ $K$-VR, $U\leq V$. Auf der Menge $V$ ist durch
+	\begin{align*}
+		(v,w)\in \sim_U \iff w-v \in U
+	\end{align*}
+	eine Äquivalenzrelation $\sim_U\subseteq V\times V$ definiert.
+\end{definition}
+Für $v\in V$ heißt $[v]_{\sim_U}=\{w\in V\mid v \sim_U W\} = \{v+u\mid u \in U\} =: v+U$ die Nebenklasse von $v$ bzgl. $U$. Die Menge $V/U:=\{v+U\mid v \in V\}=V/_{\sim_U}$ aller Nebenklassen bzgl. $U$ (ist eine Partition der Menge $V$) bildet einen $K$-VR mit Addition definiert durch $(v+U)+(w+U):=(v+w)+U$, Skalarmultiplikation definiert durch $\lambda(v+U):=\lambda v + U$. Dabei ist \begin{itemize}
+	\item $0_{V/U}=0_V+U$
+\end{itemize}
+\paragraph{Beweisskizze} 
+Wohldefiniertheit der Operatoren:\\$(\tilde{v}+ \tilde{w})-(v+w)\in U$, $\lambda \tilde{v} -\lambda v \in U$
+\begin{lemma}
+	$V$ $K$-VR, $U\leq V$. Dann ist $\mathrm{nat}_U: V\to V/U$ eine lineare Abbildung mit $\mathrm{Ker}(\mathrm{nat}_U)=U$, und heißt der natürliche Homomorphismus bzgl. $U$.
+\end{lemma}
 
 
 

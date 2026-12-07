@@ -132,7 +132,7 @@ Rechenregeln ableiten.
 	      sind $A, B \in \R$ nicht leer und es gilt für alle $a \in A, b\in B: a \leq
 		      b$\\
 	      \begin{align*}
-		      \xRightarrow[vollstaendigkeit]{Ordnungs} \exists c \in \R: \forall a\in A, b in B: a\leq c\leq b
+		      \xRightarrow[vollstaendigkeit]{Ordnungs} \exists c \in \R: \forall a\in A, b \in B: a\leq c\leq b
 	      \end{align*}
 	\item Eindeutigkeit:\\ Angenommen $c\neq \tilde{c}$ seien zwei verschiedene Suprema
 	      von $A$. Angenommen $c< \tilde{c}\implies \tilde{c}$ ist Supremum. \lightning
@@ -792,15 +792,55 @@ Lineare Abbildung $D: p \mapsto p'$ (Ableitung Polynom)
 		\item Jedes Polynom ist eine Potenzreihe mit Konvergenzradius $R=\infty$.
 		\item Die geometrische Reihe $f(z)=\sum z^k$ hat Konvergenzradius $R=1$.
 		\item $\sum \frac{1}{k}(z-0)^k$ für $z=1$ divergent und $z=-1$ konvergent.
-		\item Exponentialfunktion $\sum\limits_{k=0}^{\infty} \frac{z^k}{k!}$. Quotientenkriterium $\implies$ Reihe ist konvergent für alle $z\in \C$, d.h. $R=\infty$.
+		\item Exponentialfunktion $\sum\limits_{k=0}^{\infty} \frac{z^k}{k!}$. Konvergenzradius über Quotientenkriterium $\implies$ Reihe ist konvergent für alle $z\in \C$, d.h. $R=\infty$.
 	\end{itemize}
 \end{example}
 \begin{theorem}
 	Für alle $x,y\in\C$ gilt $\exp(x+y)=\exp(x)\exp(y)$
 \end{theorem}
 \prove Cauchyprodukt, dann ziemlich direkt
-
-
+\paragraph{Bemerkung} Man definiert für alle $q\in \Q$ $e^z=\exp(z)$.
+\begin{definition}
+	Man definiert 
+	\begin{align*}
+		\sin z &=\sum\limits_{k=0}^{\infty}(-1)^k\frac{z^{2k+1}}{(2k+1)!}\\
+		\cos z &=\sum\limits_{k=0}^{\infty}(-1)^k\frac{z^{2k}}{(2k)!}
+	\end{align*}
+\end{definition}
+\paragraph{Bemerkung}
+\begin{itemize}
+	\item der Konvergenzradius von $\sin$ und $\cos$ ist $R=\infty$, denn Majorante $e^z$
+	\item \begin{align*}
+		\sin(-z)&=-\sin(z)\\
+		\cos(-z)&=\cos(z)
+	\end{align*}
+	\item \begin{align*}
+		e^{iz}=\cos(z)+i\sin(z)
+	\end{align*}
+	über Potenzreihen
+	\item \begin{align*}
+		\cos{z}&=\frac{e^{iz}+e^{-iz}}{2}\\
+		\sin{z}&=\frac{e^{iz}-e^{-iz}}{2i}
+	\end{align*}
+	\item \begin{align*}
+		\sin^2(z) + \cos^2(z)&=\frac{(e^{iz}-e^{-iz})^2}{-4}+\frac{(e^{iz}+e^{-iz})^2}{4}\\
+		&= 1
+\end{align*}
+\item Additionstheoreme:\begin{align*}
+	\sin(x+y)&=\sin(x)\cos(y)+\cos(x)\sin(y)\\
+	\cos(x+y)&=\cos(x)\cos(y)-\sin(x)\sin(y)
+\end{align*}
+\end{itemize}
+\section{Funktionen und Stetigkeit}
+\begin{definition}
+	Eine Funktion $f: X \to Y$ ist ein Tripel bestehend aus zwei Mengen $X, Y$ und einer Abbildungsvorschrift $f$, welche jedem Element $x \in X$ genau ein $y \in Y$ zuordnet.
+\end{definition}
+\begin{itemize}
+		\item $X$ Definitionsbereich
+		\item $Y$ Wertebereich
+		\item $f(A)$ das Bild von $A$ unter $f$
+		\item $f^{-1}(B)$ das Urbild von $B$ unter $f$
+	\end{itemize}
 
 
 
