@@ -34,7 +34,7 @@ Herleitung über das Arbeitsintegral, es gilt zwangsweise Wegunabhängigkeit
 \begin{align*}
 	\vec{F}=-\nabla U(\vec{r})
 \end{align*}
-Äquipotentialflächen sind Flächen gleichen Potenzials.
+Äquipotentialflächen (Isoflächen) sind Flächen gleichen Potenzials.
 \paragraph{Vektordifferenzialoperatoren} \ \\
 Nabla-Operator:
 \begin{align*}
@@ -72,13 +72,18 @@ Weiter:
 \end{itemize}
 
 
-\subsubsection{Zentralpotential}
-Mit $\phi(\vec{r})=f(|\vec{r}|)$ gilt (Produktregel)
+\subsubsection{Zentralpotential, Kugelpotential}
+Mit $\phi(\vec{r})=f(|\vec{r}|)$ gilt (Kettenregel)
 \begin{align*}
 	\nabla \phi = \phi'\frac{\vec{r}}{r}
 \end{align*}
-\paragraph{Zentralkraftfeld}
-
+Isoflächen sind Kugeln.
+\subsubsection{Ebenes Potential}
+Mit $\phi(\vec{r})=f(\vec{n}\cdot\vec{r})$ gilt
+\begin{align*}
+	\nabla \phi = \phi'\vec{n}
+\end{align*}
+Isoflächen sind Ebenen.
 
 
 
@@ -137,7 +142,7 @@ Unter Nutzung des Fundamentallemma der Variationsrechnung erhält man:
 	\pdv{F}{y}=\odv{}{x}\left(\pdv{F}{y'}\right)
 \end{align*}
 Nebenbedingungen beachten
-\subsection{Lagrange Formalismus}
+\subsection{Lagrange-Formalismus}
 \paragraph{Prinzip der kleinsten Wirkung}\ \\
 Man ordnet jeder Bahnkurve $q(t)$ das Wirkungsfunktional
 \begin{align*}
@@ -165,9 +170,17 @@ Mit verallgemeinertem Impuls
 folgt Erhaltung dessen.\\
 Nichtlineare DGL: Kleinwinkelnäherung
 
-\paragraph{\Large Mathematisches für Differentialrechnung} \ \\
+\paragraph{\Large Mathematisches für Differentialrechnung}
 \paragraph{Satz von Schwarz} (für $k$-mal differenzierbare Funktionen Reihenfolge aller $l$-ten partiellen Ableitungen mit $l\leq k$ egal)
 \begin{align*}
 	\pdv{}{x}\left(\pdv{}{y}f\right)=\pdv{}{y}\left(\pdv{}{x}f\right)
 \end{align*}
+\paragraph{Sachen}
+\begin{align*}
+	\odif{U}=\pdv{U}{x}\odif{x}+\pdv{U}{y}\odif{y}+\pdv{U}{z}\odif{z}
+\end{align*}
+\subsection{Hamilton-Formalismus}
+
+
+
 
